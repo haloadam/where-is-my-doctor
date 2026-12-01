@@ -19,7 +19,7 @@
       "ok": true,
       "hard": true,
       "step": "02_parse_active",
-      "detail": "6360 rows (expect ~6367)"
+      "detail": "6357 rows (expect ~6367)"
     },
     {
       "name": "A-COUNTIES",
@@ -54,7 +54,7 @@
       "ok": true,
       "hard": true,
       "step": "02_parse_active",
-      "detail": "8141 memberships (expect ~8147)"
+      "detail": "8138 memberships (expect ~8147)"
     },
     {
       "name": "A-MEMBERSHIP-FANOUT",
@@ -68,21 +68,21 @@
       "ok": true,
       "hard": true,
       "step": "03_parse_vacancy",
-      "detail": "1026 vacancy rows (expect ~1021)"
+      "detail": "1033 vacancy rows (expect ~1021)"
     },
     {
       "name": "A-VAC-XCHECK",
       "ok": true,
       "hard": true,
       "step": "03_parse_vacancy",
-      "detail": "line-parse 1026 vs anchor-regex 1026"
+      "detail": "line-parse 1033 vs anchor-regex 1033"
     },
     {
       "name": "A-VAC-TYPES",
       "ok": true,
       "hard": true,
       "step": "03_parse_vacancy",
-      "detail": "{'V': 419, 'F': 341, 'G': 266} vs {'V': 415, 'F': 350, 'G': 256}"
+      "detail": "{'V': 421, 'F': 344, 'G': 268} vs {'V': 415, 'F': 350, 'G': 256}"
     },
     {
       "name": "A-VAC-JOIN",
@@ -96,7 +96,7 @@
       "ok": true,
       "hard": false,
       "step": "03_parse_vacancy",
-      "detail": "92.2% vacancies flagged persistent via OKFŐ"
+      "detail": "91.8% vacancies flagged persistent via OKFŐ"
     },
     {
       "name": "A-KSH-ROWS",
@@ -152,7 +152,7 @@
       "ok": true,
       "hard": false,
       "step": "06_join_and_score",
-      "detail": "21.1% deserts"
+      "detail": "21.2% deserts"
     },
     {
       "name": "A-POP-NULL",
@@ -164,19 +164,19 @@
   ],
   "degraded": false,
   "stats": {
-    "active_rows": 6360,
+    "active_rows": 6357,
     "distinct_k_codes": 3177,
     "settlement_count": 3155,
     "budapest_population": 1685209,
     "osm_features": 3174,
     "osm_dissolved": 3153,
     "settlements_with_geometry": 3155,
-    "desert_count": 667,
-    "served_count": 2488,
+    "desert_count": 668,
+    "served_count": 2487,
     "emitted_features": 3155,
-    "vacant_rows": 1026,
-    "persistent_rows": 946,
-    "settlements_with_vacancy": 1061,
+    "vacant_rows": 1033,
+    "persistent_rows": 948,
+    "settlements_with_vacancy": 1066,
     "max_desert_km": 20.0,
     "road_pairs": 63100,
     "road_ratio_median": 1.564,

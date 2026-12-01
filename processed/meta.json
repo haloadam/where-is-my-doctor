@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-01T10:58:14.255197+00:00",
-  "active_rows": 6360,
-  "vacant_rows": 1026,
+  "generated": "2026-12-01T22:09:04.863529+00:00",
+  "active_rows": 6357,
+  "vacant_rows": 1033,
   "settlement_count": 3155,
-  "desert_count": 667,
+  "desert_count": 668,
   "degraded": false
 }
